@@ -1,3 +1,6 @@
+[COLOR dodgerblue][B]Version 4.0.42[/B][/COLOR]
+- Audio and subtitle tracks by language: a new playback setting, Track rules, picks them as a film or episode starts. List rules in priority order as audio:subtitles, e.g. hin:eng-forced, jpn:eng, eng:eng -- Hindi audio with only forced English subtitles, else Japanese audio with English subtitles, else English with English. Within the chosen language the best track wins (Atmos, then lossless, then channels). Subtitles can be a language, a language-forced (forced tracks only) or none; a full subtitle the file lacks is still downloaded when Auto-Download Subtitles is on. Empty = Kodi's own choice, as before.
+
 [COLOR dodgerblue][B]Version 4.0.41[/B][/COLOR]
 - Anime: MediaFusion season packs now show the size of one episode instead of the whole season (a 149 GB pack reads 6.2 GB per episode), like the other providers.
 - Play Random works again from a show's options menu and from the extras window (it failed every time).
