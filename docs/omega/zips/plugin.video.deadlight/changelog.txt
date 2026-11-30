@@ -1,3 +1,8 @@
+[COLOR dodgerblue][B]Version 4.0.44[/B][/COLOR]
+- HTTP Scrapers are faster: slow site pages (HubDrive, MoviesDrive archives, post pages, HubCloud) get a second request when the first is slow, and pages that do not change are remembered, so a show's next episode and a repeat look come back almost at once.
+- Opening a film's page now warms its HTTP Scrapers and Stremio results in the background, as episode lists already did, so Play finds them ready.
+- HubCloud links: T3 is tried before the File (workers.dev) links, and Buzz last.
+
 [COLOR dodgerblue][B]Version 4.0.43[/B][/COLOR]
 - Track rules removed from DeadLight: on the box, Kodi itself now picks the audio and subtitle tracks by language rules (Settings > Player > Language > Language rules, same format, e.g. hin:eng-forced, jpn:eng, eng:eng) before the first frame, so nothing switches after the start. Subtitle auto-download works as before 4.0.42.
 
