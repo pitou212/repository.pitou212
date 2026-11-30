@@ -1,3 +1,7 @@
+[COLOR dodgerblue][B]Version 4.0.45[/B][/COLOR]
+- Direct Streams: a host that refuses the file (a dead mirror's 403) is skipped and the next source plays, instead of being tried anyway -- no more runs of failed player starts. A host that only could not be checked is still tried.
+- The film prewarm from 4.0.44 is removed (it only ran from a film's info page).
+
 [COLOR dodgerblue][B]Version 4.0.44[/B][/COLOR]
 - HTTP Scrapers are faster: slow site pages (HubDrive, MoviesDrive archives, post pages, HubCloud) get a second request when the first is slow, and pages that do not change are remembered, so a show's next episode and a repeat look come back almost at once.
 - Opening a film's page now warms its HTTP Scrapers and Stremio results in the background, as episode lists already did, so Play finds them ready.
