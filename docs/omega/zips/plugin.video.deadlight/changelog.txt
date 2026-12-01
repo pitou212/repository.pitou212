@@ -1,3 +1,7 @@
+[COLOR dodgerblue][B]Version 4.0.46[/B][/COLOR]
+- Shows that TMDb lists as one long season but IMDb splits into several (e.g. Lupin: TMDb S1E6 is IMDb S2E1 "Chapter 6") now find their Stremio and HTTP Scraper sources from the first split episode on, using the IMDb numbering DeadLight already learns when it loads the episode ratings (no extra requests). A season cached before this update picks it up at its next ratings refresh.
+- 4KHDHub: posts the site titles "Show - Network" (e.g. "From - MGM+") are found again; "From" had no 4KHDHub sources at all.
+
 [COLOR dodgerblue][B]Version 4.0.45[/B][/COLOR]
 - Direct Streams: a host that refuses the file (a dead mirror's 403) is skipped and the next source plays, instead of being tried anyway -- no more runs of failed player starts. A host that only could not be checked is still tried.
 - The film prewarm from 4.0.44 is removed (it only ran from a film's info page).
