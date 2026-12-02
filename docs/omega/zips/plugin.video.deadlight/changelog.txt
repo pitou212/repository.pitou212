@@ -1,3 +1,7 @@
+[COLOR dodgerblue][B]Version 4.0.48[/B][/COLOR]
+- Faster source search: release names are cleaned with far less work (about 6x less CPU on a box), and the loading window now opens while the providers are already searching.
+- Results window, Wide List layout: rows skip details that layout never shows, and no extra black background is drawn behind an opaque theme.
+
 [COLOR dodgerblue][B]Version 4.0.47[/B][/COLOR]
 - Fixed: an episode could show no (or too few) Stremio / HTTP Scraper sources when the background prewarm had looked it up a moment before DeadLight learned the episode's IMDb numbering (e.g. Lupin S3E1 right after opening its season). Cached results are now kept per numbering asked, so the real scrape asks again instead of reusing the wrong answer.
 
