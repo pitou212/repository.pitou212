@@ -1,3 +1,6 @@
+[COLOR dodgerblue][B]Version 4.0.52[/B][/COLOR]
+- Floppy: a short look into a title (under 5 %) no longer replaces its saved resume point -- on Floppy or on the services it syncs to. Same 5 % rule as the other providers.
+
 [COLOR dodgerblue][B]Version 4.0.51[/B][/COLOR]
 - Floppy: Continue Watching updates faster after playback. The list is loaded right after the stop is saved, so the widget reloads from the cache instead of fetching it again.
 - Floppy: anime on Watching and paused shows no longer download the whole library after every stop.
