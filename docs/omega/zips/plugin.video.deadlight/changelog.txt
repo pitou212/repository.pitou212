@@ -1,3 +1,7 @@
+[COLOR dodgerblue][B]Version 4.0.50[/B][/COLOR]
+- Floppy: a stop that cannot reach the server (outage, no network) is kept and sent again at the next Floppy sync, so the resume point and watched state are not lost. Only the newest stop per title is kept, for up to 3 days.
+- Widgets reload once after playback: the reload after a stop and the syncs that follow it are folded together.
+
 [COLOR dodgerblue][B]Version 4.0.49[/B][/COLOR]
 - Floppy (self-hosted tracker) as a watched provider: Floppy lists and manager, watched history, resume points, On Hold, Rewatch from Beginning.
 - Continue Watching and the In Progress / Watched / Dropped lists follow the selected provider (SIMKL uses its own status lists).
