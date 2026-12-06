@@ -1,3 +1,7 @@
+[COLOR dodgerblue][B]Version 4.0.51[/B][/COLOR]
+- Floppy: Continue Watching updates faster after playback. The list is loaded right after the stop is saved, so the widget reloads from the cache instead of fetching it again.
+- Floppy: anime on Watching and paused shows no longer download the whole library after every stop.
+
 [COLOR dodgerblue][B]Version 4.0.50[/B][/COLOR]
 - Floppy: a stop that cannot reach the server (outage, no network) is kept and sent again at the next Floppy sync, so the resume point and watched state are not lost. Only the newest stop per title is kept, for up to 3 days.
 - Widgets reload once after playback: the reload after a stop and the syncs that follow it are folded together.
