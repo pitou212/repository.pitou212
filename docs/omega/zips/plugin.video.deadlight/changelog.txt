@@ -1,3 +1,10 @@
+[COLOR dodgerblue][B]Version 4.0.49[/B][/COLOR]
+- Floppy (self-hosted tracker) as a watched provider: Floppy lists and manager, watched history, resume points, On Hold, Rewatch from Beginning.
+- Continue Watching and the In Progress / Watched / Dropped lists follow the selected provider (SIMKL uses its own status lists).
+- Faster anime episode matching and ID recovery; quicker TorBox pack checks on large source lists.
+- Fixed: opening Info from a source's context menu could fail; widgets refreshing on top of each other after playback.
+- Trakt / MDBList resume points: the sync after saving and the short wait before clearing are back.
+
 [COLOR dodgerblue][B]Version 4.0.48[/B][/COLOR]
 - Faster source search: release names are cleaned with far less work (about 6x less CPU on a box), and the loading window now opens while the providers are already searching.
 - Results window, Wide List layout: rows skip details that layout never shows, and no extra black background is drawn behind an opaque theme.
