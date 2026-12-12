@@ -1,3 +1,12 @@
+[COLOR dodgerblue][B]Local updates through December 12, 2026[/B][/COLOR]
+- Floppy's Continue Watching combines resumes and next episodes. Custom lists follow Kodi's watched display and Hide Watched settings.
+- Repeat Continue Watching requests can reuse the cards for the same widget refresh. Anime browse widgets batch-read cached season counts.
+- Floppy progress clearing reaches the server even if Kodi has already removed the local bookmark.
+- MDBList background sync refreshes DeadLight widgets only when MDBList is the selected watch provider and its refresh option is enabled.
+
+[COLOR dodgerblue][B]Version 4.0.53[/B][/COLOR]
+- Next Episode: pressing Stop during the credits cancels Play Automatically, even if DeadLight has already found the next episode's source. Autoplay still advances when the episode finishes. Verified on the Homatics.
+
 [COLOR dodgerblue][B]Version 4.0.52[/B][/COLOR]
 - Floppy: a short look into a title (under 5 %) no longer replaces its saved resume point -- on Floppy or on the services it syncs to. Same 5 % rule as the other providers.
 

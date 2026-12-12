@@ -1,7 +1,7 @@
 {
   "addon": "plugin.video.deadlight",
-  "archive": "plugin.video.deadlight-4.0.52.zip",
-  "revision": "4270b458a6d7809ee526b3c2f26261193a2aa2f4",
-  "sha256": "142bc0c9ab67586646f5b68b6013830abdfe770179e3b00e13ab7663694be199",
-  "version": "4.0.52"
+  "archive": "plugin.video.deadlight-4.0.53.zip",
+  "revision": "de35b690b3abaf643a136abc6db606fa91fb7c2d",
+  "sha256": "55574401821b4c086fb9f56a0ae370f412f8b618617a00ae90067af4baa4a8c9",
+  "version": "4.0.53"
 }
