@@ -264,7 +264,7 @@
         </extension>
     </addon>
     <addon id="script.skinvariables"
-    version="2.3.20"
+    version="2.3.21"
     name="Skin Variables"
     provider-name="jurialmunkey">
     <requires>
