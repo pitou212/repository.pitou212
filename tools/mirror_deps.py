@@ -55,6 +55,7 @@ MIRROR = {
     'script.module.jurialmunkey': 'signde',
     'script.module.infotagger': 'signde',
     'resource.font.robotocjksc': 'signde',
+    'resource.font.inter.unicode': 'jurialmunkey',
     # 2026-10-21: required from AF3 72.3.4.1 on -- the skin update failed with "failed to find dependency
     # resource.images.arctic.splash" until it was mirrored here.
     'resource.images.arctic.splash': 'jurialmunkey',
