@@ -1,3 +1,9 @@
+[COLOR dodgerblue][B]Version 4.0.54[/B][/COLOR]
+- Floppy: the Completed, Caught Up, Watched, History, On Hold and Dropped widgets show their titles again when "Hide watched in widgets" is on (4.0.53 hid them, leaving these widgets empty).
+- Anime: the release filter no longer fails now and then when several providers report at once (that let a provider's anime results through unfiltered).
+- Floppy: shows you hid locally stay out of Continue Watching and Next Episodes alongside Floppy's On Hold / Dropped shows.
+- Episode scrapes using only TorBox can start one cache-check batch while HTTP sources are still loading.
+
 [COLOR dodgerblue][B]Local updates through December 12, 2026[/B][/COLOR]
 - Floppy's Continue Watching combines resumes and next episodes. Custom lists follow Kodi's watched display and Hide Watched settings.
 - Repeat Continue Watching requests can reuse the cards for the same widget refresh. Anime browse widgets batch-read cached season counts.
