@@ -1,3 +1,6 @@
+[COLOR dodgerblue][B]Version 4.0.57[/B][/COLOR]
+- Windows: the backgrounds of DeadLight's own windows (panels, dialogs, rounded boxes) no longer disappear after an update. The images they use are rebuilt as soon as the next window opens, without a Kodi restart.
+
 [COLOR dodgerblue][B]Version 4.0.56[/B][/COLOR]
 - Results: with a filter on the results list (the quality pills or the filter menu), a source that fails is followed only by the rows still on screen -- the ones below it, then the ones above -- never by a row the filter hides.
 - TorBox Cloud: a download opens folder by folder (Season 1, Season 2, Extras ...). A download whose videos sit at its top stays one list; a folder shows only when a video is inside it.
