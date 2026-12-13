@@ -1,3 +1,7 @@
+[COLOR dodgerblue][B]Version 4.0.56[/B][/COLOR]
+- Results: with a filter on the results list (the quality pills or the filter menu), a source that fails is followed only by the rows still on screen -- the ones below it, then the ones above -- never by a row the filter hides.
+- TorBox Cloud: a download opens folder by folder (Season 1, Season 2, Extras ...). A download whose videos sit at its top stays one list; a folder shows only when a video is inside it.
+
 [COLOR dodgerblue][B]Version 4.0.55[/B][/COLOR]
 - AF3 Flag style: the genre line shows the genres joined by a dot (new deadlight.genres list-item property, movies, TV shows and seasons).
 - Anime: a pack of an EARLIER season from MediaFusion / Torrentio / Meteor is no longer offered for a later season's episode (Aoashi S2E11 listed the Season 1 BD pack, which plays S1E11), unless its range or the picked file states this episode.
