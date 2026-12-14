@@ -1,3 +1,12 @@
+[COLOR dodgerblue][B]Version 4.0.58[/B][/COLOR]
+- Faster searches: the result caches are opened once and shared between providers, the direct-stream sites start while the torrent providers load, and the TorBox check starts as soon as the first torrent results arrive. A repeated search no longer asks TorBox again. On Windows a first search took about 2.7 s instead of 4.2 s.
+- Faster on slow devices: release names are read with patterns built once, and the uncached list is sorted only when "Show Uncached Only" is opened.
+- Comet: for anime asked by Kitsu id the season packs come from the episode answer only (the separate pack pass found nothing new on 10 shows; One Piece took 12 s), and other titles in that answer (One Piece listed Top Gun, Zootopia 2 ...) are dropped before they are read.
+- Comet: a batch comet did not look into now shows its size per episode (Tokyo Revengers' 24-episode batch: 1.35 GB, not 32.4 GB).
+- TorBox packs: the file lists are read for every pack again, also for long series (One Piece listed none, so a pack without the episode was played first).
+- Anime: the switches in HTTP Scrapers apply to anime too -- a switched-off site no longer searches when it is ticked for anime. The anime provider list shows which ones are switched off.
+- AnimeTosho: an episode loaded ahead is reused for five minutes.
+
 [COLOR dodgerblue][B]Version 4.0.57[/B][/COLOR]
 - Windows: the backgrounds of DeadLight's own windows (panels, dialogs, rounded boxes) no longer disappear after an update. The images they use are rebuilt as soon as the next window opens, without a Kodi restart.
 
