@@ -1,3 +1,11 @@
+[COLOR dodgerblue][B]Version 4.0.59[/B][/COLOR]
+- Anime packs: the wrong episode no longer plays out of a pack numbered from 1 that does not hold the episode. One Piece E337 played "One Piece - 012" out of a 001-206 pack. A number in another season's numbering now counts only when the pack or the file names that season ("Season 2", "S2 - 24"), or when the file writes it out ("12x12").
+- Anime: a show's films (AniList side stories, sequels and prequels) are no longer offered as an episode. Bleach S1E4 listed the Hell Verse film out of a pack and the Movie Collection.
+- Anime packs: numbered openings and endings ("Bleach Ending - 04") are no longer played as the episode.
+- One Piece: packs whose chosen file is numbered by season ("5x03", "12x12", "20x01") are offered again. A pack whose file names another episode is still dropped.
+- TorBox packs: each pack's file list is read once and remembered for a day, so a repeated search checks its packs in a few milliseconds (One Piece, 81 packs: about 0.4 s the first time, 2 ms after). Packs that mix tagged and untagged files are read correctly (One Piece "E63"), and packs without the episode are dropped instead of played.
+- Anime episode numbers are read about 19 times faster.
+
 [COLOR dodgerblue][B]Version 4.0.58[/B][/COLOR]
 - Faster searches: the result caches are opened once and shared between providers, the direct-stream sites start while the torrent providers load, and the TorBox check starts as soon as the first torrent results arrive. A repeated search no longer asks TorBox again. On Windows a first search took about 2.7 s instead of 4.2 s.
 - Faster on slow devices: release names are read with patterns built once, and the uncached list is sorted only when "Show Uncached Only" is opened.
