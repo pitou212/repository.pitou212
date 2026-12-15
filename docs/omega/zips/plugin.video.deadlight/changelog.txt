@@ -1,3 +1,7 @@
+[COLOR dodgerblue][B]Version 4.0.60[/B][/COLOR]
+- Anime: a show's film is no longer offered as an episode when its title is also a TV arc's or is the show's name with a number. Demon Slayer S2E1 listed the Mugen Train film, Jujutsu Kaisen S1E1 listed Jujutsu Kaisen 0. The film is known by a movie word or the film's year in the name; the TV arc's own releases stay.
+- TorBox packs: a pack whose file list came back empty is no longer dropped as fake (4.0.59).
+
 [COLOR dodgerblue][B]Version 4.0.59[/B][/COLOR]
 - Anime packs: the wrong episode no longer plays out of a pack numbered from 1 that does not hold the episode. One Piece E337 played "One Piece - 012" out of a 001-206 pack. A number in another season's numbering now counts only when the pack or the file names that season ("Season 2", "S2 - 24"), or when the file writes it out ("12x12").
 - Anime: a show's films (AniList side stories, sequels and prequels) are no longer offered as an episode. Bleach S1E4 listed the Hell Verse film out of a pack and the Movie Collection.
