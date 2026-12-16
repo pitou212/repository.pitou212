@@ -25,7 +25,7 @@
         </extension>
     </addon>
     <addon id="plugin.video.themoviedb.helper"
-    version="6.22.6"
+    version="6.22.9"
     name="TMDb Helper"
     provider-name="jurialmunkey">
     <requires>
@@ -33,7 +33,7 @@
       <import addon="script.module.requests" version="2.9.1"/>
       <import addon="script.module.pil" version="1.1.7"/>
       <import addon="script.module.addon.signals" version="0.0.6" />
-      <import addon="script.module.jurialmunkey" version="0.2.39" />
+      <import addon="script.module.jurialmunkey" version="0.2.40" />
       <import addon="script.module.infotagger" version="0.1.0" />
       <import addon="script.module.qrcode" version="6.1.0" />
     </requires>
@@ -71,6 +71,10 @@
         <screenshot>resources/screenshot-01.jpg</screenshot>
         <screenshot>resources/screenshot-02.jpg</screenshot>
       </assets>
+      <news>- Extrafanart cycles through its slots without repeats; new setting to choose which slots are used
+    - fanart.tv image URLs are requoted without importing requests
+    - Ratings cache retries entries with missing provider values, and rolls back if a save fails
+    - Monitor polling pauses while Kine has the GUI suspended</news>
     </extension>
     </addon>
     <addon id="repository.pitou212" name="Pitou Repository" version="1.0.4" provider-name="pitou212">
@@ -214,7 +218,7 @@
       </extension>
     
     </addon>
-    <addon id="script.module.jurialmunkey" name="jurialmunkey common" provider-name="jurialmunkey" version="0.2.39">
+    <addon id="script.module.jurialmunkey" name="jurialmunkey common" provider-name="jurialmunkey" version="0.2.40">
       <requires>
         <import addon="xbmc.python" version="3.0.1"/>
         <import addon="script.module.requests" version="2.9.1"/>
@@ -222,9 +226,12 @@
       </requires>
       <extension point="xbmc.python.module" library="resources/modules" />
       <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Common code for jurialmunkey add-ons</summary>
         <description lang="en_GB">Common code required by TMDbHelper and other related jurialmunkey add-ons</description>
-        <description lang="zh_CN">TMDb 助手及其他相关 jurialmunkey 插件所需的通用代码</description>
         <license>GPL-3.0-or-later</license>
+        <news>- Give each thread its own SimpleCache connection and close it explicitly
+    - Isolate cache state and repair empty databases
+    - Fix parameter parsing when values contain more than one '='</news>
         <website>https://github.com/jurialmunkey/script.module.jurialmunkey</website>
         <assets>
           <icon>icon.png</icon>
