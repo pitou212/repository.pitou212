@@ -1,3 +1,10 @@
+[COLOR dodgerblue][B]Version 4.0.62[/B][/COLOR]
+- Networks: HBO Max, Showtime, Paramount+ and Sky 1 list all their shows again. TMDb gave the renamed services new ids, so HBO Max stopped at 2023. Saved widgets get the full lists too.
+- Providers: Tubi TV for films and shows.
+- Episodes with no air date on an ended or canceled show are listed when they come before the last episode aired. A Country Practice S8 was empty.
+- Kodi Log Viewer: newest first, oldest first, or errors only in either order; an error keeps its details under it.
+- Log viewer and changelog: long texts are cut after about 150 lines. Kodi froze while it laid them out (over 2 minutes for a full log).
+
 [COLOR dodgerblue][B]Version 4.0.61[/B][/COLOR]
 - Anime: the first four anime episodes on Continue Watching are prepared in the background, so a click there no longer waits for a slow first answer from AnimeTosho.
 - AnimeTosho: prepared answers are kept for 30 minutes for a new episode and 12 hours for an older one (they were kept 5 minutes).
